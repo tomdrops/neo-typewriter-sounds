@@ -3,10 +3,9 @@
 
 name: Build NEO
 
+# Fork builds macOS locally (signed & notarized) and attaches releases manually;
+# keep workflow_dispatch for on-demand CI builds without clobbering v* releases.
 on:
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch: {}
 
 permissions:
