@@ -1,0 +1,24 @@
+1960s Mechanical Typewriter
+Mechanism: mechanical
+Adapted from "OLD_Typewriter_ALL.wav" by Spring_Tide (Freesound), licensed under CC0 1.0.
+Original recording: https://freesound.org/s/259498/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Created locally with Spillypack Studio.
+Mono 48 kHz 16-bit PCM WAV.
+
+Slots:
+down_0.wav: 196 ms (Anschlag 1)
+down_1.wav: 178 ms (Anschlag 2)
+down_2.wav: 209 ms (Anschlag 3)
+down_3.wav: 103 ms (Anschlag 4)
+down_4.wav: 149 ms (Anschlag 5)
+down_5.wav: 194 ms (Anschlag 6)
+space_down_0.wav: 313 ms (Leertaste 1)
+space_down_1.wav: 246 ms (Leertaste 2)
+return_down_0.wav: 1150 ms (Wagen 1)
+bell_down_0.wav: 650 ms (Glocke 1 (3 727 Hz))
+backspace_down_0.wav: 178 ms (Rücktaste 1)
+backspace_down_1.wav: 209 ms (Rücktaste 2)
+modifier_down_0.wav: 376 ms (Sondertaste 1)
+previousline_down_0.wav: 237 ms (Zeile aufwärts 1)
+nextline_down_0.wav: 588 ms (Zeile abwärts 1)

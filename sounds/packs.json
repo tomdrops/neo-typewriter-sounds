@@ -1,0 +1,267 @@
+[
+  {
+    "id": "1960s-mechanical-typewriter",
+    "name": "1960s Mechanical Typewriter",
+    "mechanism": "mechanical",
+    "playbackGain": 1,
+    "hasBell": true,
+    "files": {
+      "down": {
+        "normal": [
+          "down_0.wav",
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav"
+        ],
+        "space": [
+          "space_down_0.wav",
+          "space_down_1.wav"
+        ],
+        "return": [
+          "return_down_0.wav"
+        ],
+        "backspace": [
+          "backspace_down_0.wav",
+          "backspace_down_1.wav"
+        ],
+        "modifier": [
+          "modifier_down_0.wav"
+        ],
+        "previousline": [
+          "previousline_down_0.wav"
+        ],
+        "nextline": [
+          "nextline_down_0.wav"
+        ],
+        "bell": [
+          "bell_down_0.wav"
+        ]
+      },
+      "up": {
+        "normal": [
+          "up_0.wav",
+          "up_1.wav",
+          "up_2.wav",
+          "up_3.wav"
+        ],
+        "return": [
+          "return_up_0.wav"
+        ]
+      }
+    },
+    "credit": {
+      "artist": "Spring_Tide (Freesound)",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "mechanism": "mechanical",
+      "source": "https://freesound.org/s/259498/",
+      "title": "OLD_Typewriter_ALL.wav"
+    }
+  },
+  {
+    "id": "daisy-wheel-typewriter",
+    "name": "Daisy Wheel Typewriter",
+    "mechanism": "electric",
+    "playbackGain": 1,
+    "hasBell": false,
+    "files": {
+      "down": {
+        "normal": [
+          "down_0.wav",
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav",
+          "down_6.wav",
+          "down_7.wav",
+          "down_8.wav",
+          "down_9.wav",
+          "down_10.wav",
+          "down_11.wav",
+          "down_12.wav",
+          "down_13.wav",
+          "down_14.wav",
+          "down_15.wav"
+        ],
+        "space": [
+          "space_down_0.wav",
+          "space_down_1.wav"
+        ],
+        "return": [
+          "return_down_0.wav",
+          "return_down_1.wav"
+        ],
+        "backspace": [
+          "backspace_down_0.wav",
+          "backspace_down_1.wav"
+        ],
+        "modifier": [
+          "modifier_down_0.wav"
+        ]
+      },
+      "up": {
+        "normal": [
+          "up_0.wav",
+          "up_1.wav",
+          "up_2.wav",
+          "up_3.wav"
+        ],
+        "return": [
+          "return_up_0.wav"
+        ]
+      }
+    },
+    "credit": {
+      "artist": "FreqMan (Freesound)",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "mechanism": "electric",
+      "source": "https://freesound.org/s/32269/",
+      "title": "daisywheel.wav"
+    }
+  },
+  {
+    "id": "ibm-selectric-ii",
+    "name": "IBM Selectric II",
+    "mechanism": "electric",
+    "playbackGain": 1,
+    "hasBell": false,
+    "files": {
+      "down": {
+        "normal": [
+          "down_0.wav",
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav",
+          "down_6.wav",
+          "down_7.wav",
+          "down_8.wav",
+          "down_9.wav",
+          "down_10.wav",
+          "down_11.wav",
+          "down_12.wav",
+          "down_13.wav",
+          "down_14.wav",
+          "down_15.wav"
+        ],
+        "space": [
+          "space_down_0.wav",
+          "space_down_1.wav"
+        ],
+        "return": [
+          "return_down_0.wav",
+          "return_down_1.wav"
+        ],
+        "backspace": [
+          "backspace_down_0.wav",
+          "backspace_down_1.wav"
+        ],
+        "modifier": [
+          "modifier_down_0.wav"
+        ],
+        "previousline": [
+          "previousline_down_0.wav"
+        ],
+        "nextline": [
+          "nextline_down_0.wav"
+        ]
+      },
+      "up": {
+        "normal": [
+          "up_0.wav",
+          "up_1.wav",
+          "up_2.wav",
+          "up_3.wav"
+        ],
+        "return": [
+          "return_up_0.wav"
+        ]
+      }
+    },
+    "credit": {
+      "artist": "secretmojo (Freesound)",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "mechanism": "electric",
+      "source": "https://freesound.org/s/224012/",
+      "title": "Typewriter, IBM Selectric II"
+    }
+  },
+  {
+    "id": "olivetti-lettera-22",
+    "name": "Olivetti Lettera 22",
+    "mechanism": "mechanical",
+    "playbackGain": 1,
+    "hasBell": true,
+    "files": {
+      "down": {
+        "normal": [
+          "down_0.wav",
+          "down_1.wav",
+          "down_2.wav",
+          "down_3.wav",
+          "down_4.wav",
+          "down_5.wav",
+          "down_6.wav",
+          "down_7.wav",
+          "down_8.wav",
+          "down_9.wav",
+          "down_10.wav",
+          "down_11.wav",
+          "down_12.wav",
+          "down_13.wav",
+          "down_14.wav",
+          "down_15.wav"
+        ],
+        "space": [
+          "space_down_0.wav",
+          "space_down_1.wav"
+        ],
+        "return": [
+          "return_down_0.wav",
+          "return_down_1.wav"
+        ],
+        "backspace": [
+          "backspace_down_0.wav"
+        ],
+        "modifier": [
+          "modifier_down_0.wav"
+        ],
+        "previousline": [
+          "previousline_down_0.wav"
+        ],
+        "nextline": [
+          "nextline_down_0.wav"
+        ],
+        "bell": [
+          "bell_down_0.wav",
+          "bell_down_1.wav"
+        ]
+      },
+      "up": {
+        "normal": [
+          "up_0.wav",
+          "up_1.wav",
+          "up_2.wav",
+          "up_3.wav"
+        ],
+        "return": [
+          "return_up_0.wav"
+        ]
+      }
+    },
+    "credit": {
+      "artist": "keithpeter (Freesound)",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "mechanism": "mechanical",
+      "source": "https://freesound.org/s/123344/",
+      "title": "typewriter-olivetti-lettra-22.wav"
+    }
+  }
+]

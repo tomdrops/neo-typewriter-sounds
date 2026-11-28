@@ -32,6 +32,7 @@ for (const f of [...APP_FILES, 'covers.js', 'styles.css', 'i18n.js']) copy(path.
 copy(path.join(mods, 'jszip', 'dist', 'jszip.min.js'), path.join(www, 'jszip.min.js'));
 copyDir(path.join(root, 'fonts'), path.join(www, 'fonts'));
 copyDir(path.join(root, 'locales'), path.join(www, 'locales'));
+if (fs.existsSync(path.join(root, 'sounds'))) copyDir(path.join(root, 'sounds'), path.join(www, 'sounds'));
 
 // Hunspell. The package finds its browser build through an import map
 // (#hunspell-glue) that a phone's web view doesn't have, so point it at the

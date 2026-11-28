@@ -171,6 +171,7 @@
   <script src="app/litrpg.js"></script>
   <script src="app/typing-rules.js"></script>
   <script src="app/vim.js"></script>
+  <script src="app/sounds.js"></script>
   <script src="app/screenplay.js"></script>
   <script src="app/footnotes.js"></script>
   <script src="app/nav.js"></script>
@@ -252,6 +253,7 @@
         seg(t('Page'), [['night', t('Night')], ['paper', t('Paper')], ['light', t('Light')]], lib.pageTheme || 'night', (v) => ({ type: 'pageTheme', value: v })) +
         tick(t('Brighter Interface'), document.body.classList.contains('bright'), { type: 'uiBright' }) +
         tick(t('Typewriter scrolling'), st.typewriter, { type: 'typewriter' }) +
+        `<div class="pm-row"><span class="pm-label">${t('Typewriter sounds')}</span><span class="pm-seg"><button class="${lib.typewriterSounds ? 'on' : ''}" data-msg='${JSON.stringify({ type: 'typewriterSounds' })}'>${t('Configure…')}</button></span></div>` +
         // (the dictionary is the desktop's choice, which comes along in library.json)
         tick(t('Spellcheck'), typeof spellOn !== 'undefined' && spellOn, { type: 'spellcheck' }) +
         (script ? '' : tick(t('Flush paragraph') + '  ⇧Enter', st.flush, { type: 'flush' })) +
@@ -279,7 +281,7 @@
       if (b.dataset.msg) {
         const msg = JSON.parse(b.dataset.msg);
         send(msg);
-        if (msg.type === 'stats' || msg.type === 'help' || msg.type === 'export' || msg.type === 'options') { closeMenu(); return; }
+        if (msg.type === 'stats' || msg.type === 'help' || msg.type === 'export' || msg.type === 'options' || msg.type === 'typewriterSounds') { closeMenu(); return; }
         setTimeout(buildMenu, 60); // reflect the new state
       }
     });

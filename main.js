@@ -2787,6 +2787,13 @@ ipcMain.on('typewriter:state', (_e, on) => {
   typewriterState = on;
   try { buildMenu(); } catch (err) { logError('menu', err); }
 });
+let typewriterSoundsState = false;
+ipcMain.on('sounds:state', (_e, on) => {
+  on = !!on;
+  if (on === typewriterSoundsState) return;
+  typewriterSoundsState = on;
+  try { buildMenu(); } catch (err) { logError('menu', err); }
+});
 // Format → Non-Breaking Marks shows whether the tint is on
 let nbspMarksState = false;
 ipcMain.on('nbspmarks:state', (_e, on) => {
@@ -3231,6 +3238,23 @@ function buildMenu() {
       ]
     },
     {
+      label: t('Sound'),
+      submenu: [
+        {
+          label: t('Typewriter Sounds'),
+          accelerator: 'CmdOrCtrl+Shift+M',
+          type: 'checkbox',
+          checked: typewriterSoundsState,
+          click: () => sendToWindow({ type: 'typewriterSoundsToggle' })
+        },
+        {
+          label: t('Typewriter Settings…'),
+          accelerator: 'CmdOrCtrl+Alt+M',
+          click: () => sendToWindow({ type: 'typewriterSounds' })
+        }
+      ]
+    },
+    {
       role: 'windowMenu',
       label: t('Window'),
       submenu: [
@@ -3255,6 +3279,10 @@ function buildMenu() {
         {
           label: t('NEO for iPad and iPhone…'),
           click: () => { showPocketInfo().catch((err) => logError('pocket info', err)); }
+        },
+        {
+          label: t('Typewriter Sounds…'),
+          click: () => sendToWindow({ type: 'soundsHelp' })
         },
         { type: 'separator' },
         {

@@ -1,0 +1,35 @@
+Olivetti Lettera 22
+Mechanism: mechanical
+Adapted from "typewriter-olivetti-lettra-22.wav" by keithpeter (Freesound), licensed under CC0 1.0.
+Original recording: https://freesound.org/s/123344/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Created locally with Spillypack Studio.
+Mono 48 kHz 16-bit PCM WAV.
+
+Slots:
+down_0.wav: 248 ms (Anschlag 1)
+down_1.wav: 259 ms (Anschlag 2)
+down_2.wav: 261 ms (Anschlag 3)
+down_3.wav: 277 ms (Anschlag 4)
+down_4.wav: 271 ms (Anschlag 5)
+down_5.wav: 241 ms (Anschlag 6)
+down_6.wav: 256 ms (Anschlag 7)
+down_7.wav: 252 ms (Anschlag 8)
+down_8.wav: 257 ms (Anschlag 9)
+down_9.wav: 252 ms (Anschlag 10)
+down_10.wav: 251 ms (Anschlag 11)
+down_11.wav: 253 ms (Anschlag 12)
+down_12.wav: 252 ms (Anschlag 13)
+down_13.wav: 258 ms (Anschlag 14)
+down_14.wav: 267 ms (Anschlag 15)
+down_15.wav: 230 ms (Anschlag 16)
+space_down_0.wav: 116 ms (Leertaste 1)
+space_down_1.wav: 333 ms (Leertaste 2)
+return_down_0.wav: 1120 ms (Wagen 1)
+return_down_1.wav: 1185 ms (Wagen 2)
+bell_down_0.wav: 313 ms (Glocke 1)
+bell_down_1.wav: 235 ms (Glocke 2)
+backspace_down_0.wav: 335 ms (Rücktaste 1)
+modifier_down_0.wav: 198 ms (Sondertaste 1)
+previousline_down_0.wav: 243 ms (Zeile aufwärts 1)
+nextline_down_0.wav: 392 ms (Zeile abwärts 1)

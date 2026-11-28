@@ -373,6 +373,10 @@ function bookShortcutSections() {
         ['⌘⌥H', tk('Hide other apps')]
       ] : [])
     ] },
+    { title: tk('Sound'), rows: [
+      [K('⌘⇧M', 'Ctrl+Shift+M'), tk('Toggle typewriter sounds'), tk('Turns keystroke audio on or off without leaving the page.')],
+      [K('⌘⌥M', 'Ctrl+Alt+M'), tk('Typewriter settings'), tk('Choose a typewriter, volume, stereo width, and margin bell.')]
+    ] },
     // only for writers who turned them on (Options)
     ...(vimEnabled ? [{ title: tk('Vim keys'), rows: [
       ['Esc', tk('Stop writing and move around the page'), tk('i, a or o goes back to writing.')],
@@ -426,9 +430,9 @@ function showHelp() {
       </div>`).join('')}</dl></section>`);
   // Keep Writing and Formatting first, with similar amounts of content per column.
   // Vim keys, there only while they're on, runs across both below them.
-  content.innerHTML = [[0, 2, 4, 5], [1, 3]].map((column) => `<div class="shortcuts-column">${
+  content.innerHTML = [[0, 2, 4, 5], [1, 3, 6]].map((column) => `<div class="shortcuts-column">${
     column.map((index) => sections[index]).join('')
-  }</div>`).join('') + (sections[6] ? `<div class="shortcuts-wide">${sections[6]}</div>` : '');
+  }</div>`).join('') + (sections[7] ? `<div class="shortcuts-wide">${sections[7]}</div>` : '');
   const close = () => {
     document.removeEventListener('keydown', handleKeyDown, true);
     bd.remove();

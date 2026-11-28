@@ -269,6 +269,7 @@ function applyLook() {
   applyPaged();
   vimEnabled = featureOn('vim');
   applyVim();
+  if (typeof applyTypewriterSounds === 'function') applyTypewriterSounds();
   focusLevel = featureOn('focus') && FOCUS_LEVELS.includes(library.focus) ? library.focus : 'off';
   applyFocus();
 }

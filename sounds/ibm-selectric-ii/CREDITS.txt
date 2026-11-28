@@ -1,0 +1,34 @@
+IBM Selectric II
+Mechanism: electric
+Adapted from "Typewriter, IBM Selectric II" by secretmojo (Freesound), licensed under CC0 1.0.
+Original recording: https://freesound.org/s/224012/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Created locally with Spillypack Studio.
+Mono 48 kHz 16-bit PCM WAV.
+
+Slots:
+down_0.wav: 141 ms (Strike 1)
+down_1.wav: 191 ms (Strike 2)
+down_2.wav: 119 ms (Strike 3)
+down_3.wav: 148 ms (Strike 4)
+down_4.wav: 118 ms (Strike 5)
+down_5.wav: 102 ms (Strike 6)
+down_6.wav: 124 ms (Strike 7)
+down_7.wav: 108 ms (Strike 8)
+down_8.wav: 113 ms (Strike 9)
+down_9.wav: 163 ms (Strike 10)
+down_10.wav: 138 ms (Strike 11)
+down_11.wav: 151 ms (Strike 12)
+down_12.wav: 184 ms (Strike 13)
+down_13.wav: 128 ms (Strike 14)
+down_14.wav: 130 ms (Strike 15)
+down_15.wav: 154 ms (Strike 16)
+space_down_0.wav: 102 ms (Spacebar 1)
+space_down_1.wav: 99 ms (Spacebar 2)
+return_down_0.wav: 867 ms (Carriage 2)
+return_down_1.wav: 1348 ms (Carriage Return 2)
+backspace_down_0.wav: 76 ms (Backspace 1)
+backspace_down_1.wav: 130 ms (Backspace 2)
+modifier_down_0.wav: 452 ms (Modifier 1)
+previousline_down_0.wav: 718 ms (Zeile aufwärts 1)
+nextline_down_0.wav: 493 ms (Zeile abwärts 1)
