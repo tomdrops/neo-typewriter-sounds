@@ -1,4 +1,10 @@
-# NEO
+# NEO — Typewriter Sounds Fork
+
+> **A fork of [hughhowey/neo](https://github.com/hughhowey/neo), with the acoustic soul of a real typewriter built in.**
+>
+> Some writers need dead silence. I’m the opposite: give my fingers the right acoustic rhythm — the snap of mechanical typebars, the thwack of an IBM Selectric, that soft brass *ding* just before the right margin — and my brain drops straight into flow.
+>
+> This fork brings the sound engine from **Spilly** (my macOS typewriter-sound app) right inside NEO. Everything else is pure NEO, completely silent by default, and your books stay in the exact same `NEO Library` folder.
 
 **A distraction-free word processor for authors, by a wannabe author.**
 
@@ -32,6 +38,15 @@ Your library looks like a bookshelf, not a file list. Labeled shelves you organi
 **Just a blank page** 
 
 There's a white page by default or a dark mode (which I now prefer!). Controls fade until you mouse over them. Chapters number and renumber themselves automatically. Drop caps mark chapter openings, because I'm a sucker for drop-caps. Em dashes, true ellipses, and curly quotes sort themselves out as you type. Spellcheck exists only when you invoke it — no more red squiggles mid-sentence triggering your imposter syndrome.
+
+**Typewriter sounds (for writers who think in rhythm)**
+
+Most typewriter sound apps are just a cheesy click loop stapled onto your keyboard. This isn’t that. Ported from **Spilly** — my macOS typewriter-sound app — and rebuilt directly inside NEO’s editor, it actually *knows* where you are on the page, unlocking things a standalone app isn’t even allowed to know:
+
+- **A real right-margin bell** — rings softly near the end of each visual line, even when you’re flying through auto-wrapped prose and never touch Return (or switch it to Return-only, or off).
+- **Honest carriage returns** — hit Enter after two words and you get a short zip; hit it at the end of a full line and you get the full sweep.
+- **Four real machines** — *1960s Mechanical Typewriter*, *Olivetti Lettera 22*, *IBM Selectric II*, and *Daisy Wheel Typewriter*, all crafted from open CC0 / CC BY 4.0 recordings. Mechanical machines span your keyboard; electric ones subtly glide left to right across the stereo field as your words cross the page.
+- **Zero clutter, silent by default** — flip it on or off mid-sentence with `⌘⇧M` (`Ctrl+Shift+M`), or pop open **Sound → Typewriter Settings…** (`⌘⌥M` / `Ctrl+Alt+M`) to pick your machine, volume, stereo width, and bell. Preferences stay on your machine and never touch your book files. See **Help → Typewriter Sounds…** for details and recording credits.
 
 **Enter, Enter, Enter** 
 
@@ -98,8 +113,8 @@ NEO speaks English, French, Spanish, Portuguese, German, Italian, Dutch, Polish,
 Requires [Node.js](https://nodejs.org).
 
 ```
-git clone https://github.com/hughhowey/neo.git
-cd neo
+git clone https://github.com/tomdrops/neo-typewriter-sounds.git
+cd neo-typewriter-sounds
 npm install
 npm start
 ```
